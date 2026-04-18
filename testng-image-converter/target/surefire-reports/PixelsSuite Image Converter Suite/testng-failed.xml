@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [PixelsSuite Image Converter Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Image Converter Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.pixelssuite.tests.topng.ToPngManualTestCasesTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="validateSelectFileInvalidUploads" invocation-numbers="0 1 2 3 4"/>
+          <include name="setUpSuiteDirectories"/>
+          <include name="TC_037_downloadAfterChangingFormatMultipleTimes"/>
+          <include name="validateDragDropInvalidUploads" invocation-numbers="0 1 2 3 4"/>
+          <include name="cleanUpSuite"/>
+          <include name="TC_029_changeTargetFormatViaDropdown"/>
+        </methods>
+      </class> <!-- com.pixelssuite.tests.topng.ToPngManualTestCasesTest -->
+      <class name="com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="validateSelectFileInvalidUploads" invocation-numbers="0 1 2 3 4"/>
+          <include name="setUpSuiteDirectories"/>
+          <include name="validateDragDropInvalidUploads" invocation-numbers="0 1 2 3 4"/>
+          <include name="TC_037_downloadAfterChangingFormatMultipleTimes"/>
+          <include name="cleanUpSuite"/>
+          <include name="TC_029_changeTargetFormatViaDropdown"/>
+        </methods>
+      </class> <!-- com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest -->
+      <class name="com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest">
+        <methods>
+          <include name="TC_029_changeTargetFormatViaDropdown"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="TC_037_downloadAfterChangingFormatMultipleTimes"/>
+          <include name="setUpSuiteDirectories"/>
+          <include name="validateDragDropInvalidUploads" invocation-numbers="0 1 2 3 4"/>
+          <include name="cleanUpSuite"/>
+          <include name="validateSelectFileInvalidUploads" invocation-numbers="0 1 2 3 4"/>
+        </methods>
+      </class> <!-- com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest -->
+    </classes>
+  </test> <!-- Image Converter Tests(failed) -->
+</suite> <!-- Failed suite [PixelsSuite Image Converter Suite] -->

@@ -1,0 +1,53 @@
+TC ID,Test Case Description,Steps,Expected Result,Actual Result,Status
+File Upload – Select File,,,,,
+TC-001,Upload valid PNG via Select files,Click 'Select files'; choose a .png from device,File accepted; size displayed; format defaults to PNG → JPG; preview renders,File was successfully accepted with size shown and preview displayed,Pass
+TC-002,Upload valid JPG via Select files,Click 'Select files'; choose a .jpg file,File accepted; dimensions shown; preview rendered correctly,The JPG file uploaded without issues and preview appeared correctly,Pass
+TC-003,Upload valid WEBP via Select files,Click 'Select files'; choose a .webp file,File accepted; format options available; preview shown,WEBP file uploaded correctly with preview visible,Pass
+TC-004,Upload unsupported format (.pdf) via Select files,Click 'Select files'; choose a .pdf file,Error message shown; file rejected; state remains empty,PDF file was accepted without showing any error message,Fail
+TC-005,Upload unsupported format (.gif) via Select files,Click 'Select files'; choose a .gif file,Error message shown; file rejected,file rejected without any Error message,Fail
+TC-006,Upload file > 20 MB via Select files,Click 'Select files'; choose an image larger than 20 MB,Error: file exceeds 20 MB limit; upload blocked,file rejected without any Error message,Fail
+TC-007,Upload file exactly at 20 MB via Select files,Click 'Select files'; choose a file of exactly 20 MB,File accepted or clear boundary error if limit is exclusive,file rejected without any Error message,Fail
+TC-008,Upload corrupted / zero-byte file via Select files,Click 'Select files'; choose a corrupted image file,Error shown; no crash; state remains empty,No error appeared when uploading the corrupted file,Fail
+TC-009,Cancel file picker dialog,Click 'Select files'; open dialog; press Cancel without selecting,Nothing changes; page remains in previous state,Page stayed unchanged after cancelling the file picker,Pass
+TC-010,Replace existing PNG upload with new file,Upload image A via Select files; then upload image B via Select files,Preview and Convert panel update to reflect image B only,New image replaced the previous one in both preview and convert panels,Pass
+File Upload – Drag & Drop,,,,,
+TC-011,Upload valid PNG via drag & drop,Drag a .png file from file explorer onto the drop zone,File accepted; size displayed; format defaults to PNG → JPG; preview renders,PNG file was accepted via drag & drop with preview shown,Pass
+TC-012,Upload valid JPG via drag & drop,Drag a .jpg file onto the drop zone,File accepted; dimensions shown; preview rendered correctly,JPG file dragged and dropped successfully with correct preview,Pass
+TC-013,Upload valid WEBP via drag & drop,Drag a .webp file onto the drop zone,File accepted; format options available; preview shown,webp file dragged and dropped successfully with correct preview,Pass
+TC-014,Upload unsupported format (.pdf) via drag & drop,Drag a .pdf file onto the drop zone,Error message shown; file rejected; drop zone resets,PDF file was not  accepted through drag and drop but no error message,Fail
+TC-015,Upload unsupported format (.gif) via drag & drop,Drag a .gif file onto the drop zone,Error message shown; file rejected,GIF file was not  accepted through drag and drop but no error message,Fail
+TC-016,Upload file > 20 MB via drag & drop,Drag an image larger than 20 MB onto the drop zone,Error: file exceeds 20 MB limit; upload blocked,file rejected without any Error message,Fail
+TC-017,Upload file exactly at 20 MB via drag & drop,Drag a file of exactly 20 MB onto the drop zone,File accepted or clear boundary error if limit is exclusive,file rejected without any Error message,Fail
+TC-018,Upload corrupted / zero-byte file via drag & drop,Drag a corrupted image onto the drop zone,Error shown; no crash; drop zone resets,file rejected without any Error message,Fail
+TC-019,Drop zone highlights on drag-over,Drag a file over the drop zone without releasing,Drop zone highlights (border/bg change) to indicate valid drop target,high lighted even for the corrupted file,Fail
+TC-020,Drop file outside the drop zone,Drag a file and release it outside the drop zone area,File not uploaded; page does not navigate away; drop zone unchanged,File was ignored when dropped outside the designated area,Pass
+TC-021,Replace existing upload via drag & drop,Upload image A; then drag image B onto the drop zone,Preview and Convert panel update to reflect image B only,Dragging a new image successfully replaced the previous upload,Pass
+Preview Panel,,,,,
+TC-022,Preview shown after upload,Upload any valid image via either method,Thumbnail rendered in Preview panel immediately after upload,Preview thumbnail appeared right after successful upload,Pass
+TC-023,Default state — no file selected,Load the page without uploading anything,Preview panel shows 'No image yet.' placeholder text,"Placeholder text ""No image yet."" was visible on initial load",Pass
+TC-024,Preview cleared after Clear action,Upload an image; click 'Clear',Preview resets to 'No image yet.'; Convert panel shows 'Select an image to convert.',Previous image remained visible even after clicking Clear,Fail
+TC-025,Preview aspect ratio preserved — landscape,Upload a wide landscape image,Preview image maintains correct aspect ratio without distortion,Landscape image displayed in preview with proper proportions,Pass
+TC-026,Preview aspect ratio preserved — portrait,Upload a tall portrait image,Preview image maintains correct aspect ratio without distortion,Portrait image kept its correct aspect ratio in the preview,Pass
+Convert Panel,,,,,
+TC-027,Size metadata displayed correctly,Upload a 6000×4000 PNG image,Size: 6000×4000' shown in Convert panel,File was successfully accepted with size shown and preview displayed,Pass
+TC-028,Default format label is PNG → JPG,Upload a PNG image,Format dropdown defaults to 'PNG → JPG',Dropdown showed PNG → JPG as the default selection,Pass
+TC-029,Change target format via dropdown,Upload a PNG; open Format dropdown; select a different target format,Label updates to new format; Download converts to chosen format,Format dropdown did not respond to selection,Fail
+TC-030,Convert panel hidden before upload,Visit page with no file selected,"Convert panel shows only 'Select an image to convert.' — no size, no dropdown, no Download button",Convert panel correctly displayed the placeholder message only,Pass
+TC-031,Same source and target format,Upload PNG; set target format to PNG,App handles gracefully — disables same-format option or shows a warning,Format dropdown remained non-functional,Fail
+TC-032,All supported target formats in dropdown,Upload a PNG image; open Format dropdown,All valid output formats are listed in dropdown,Format dropdown was not functioning,Fail
+Download,,,,,
+TC-033,Download converted file (PNG → JPG),Upload PNG; keep default format; click 'Download',JPG file downloaded; file opens correctly; image content preserved,JPG file downloaded successfully with original image content intact,Pass
+TC-034,Downloaded file has .jpg extension,Convert to JPG; click Download,Downloaded file has .jpg extension,Downloaded file carried the .jpg extension correctly,Pass
+TC-035,Download button not visible without upload,Load page; do not upload any file,Download button is absent or disabled,Download button was not visible before any upload,Pass
+TC-036,Downloaded image is not corrupted,Upload a high-res PNG; download as JPG; open the file,Downloaded JPG opens correctly; visually matches original; no artifacts,Downloaded JPG file opened without corruption or visible artifacts,Pass
+TC-037,Download after changing format multiple times,Upload image; switch format twice; click Download,Downloaded file matches last selected format,"Format selection did not work, so download behavior could not be verified",Fail
+UI / UX & Edge Cases,,,,,
+TC-038,Clear' button resets entire state,Upload a file; click 'Clear',"Drop zone, Convert panel, and Preview all return to initial empty state",Previous uploaded image remained visible after using Clear,Fail
+TC-039,Page loads with no errors,Navigate to pixelssuite.com/convert-to-jpg fresh,No JS console errors; layout renders correctly; placeholder text shown,Page loaded cleanly with no console errors and correct placeholder,Pass
+TC-040,Responsive layout on tablet viewport,Resize browser to ~768 px width,Convert and Preview panels adjust without overflow or broken layout,Panels adjusted properly on tablet-sized viewport,Pass
+TC-041,Responsive layout on mobile viewport,Resize browser to ~375 px width,Layout stacks vertically; all controls usable; no horizontal scroll,Layout stacked nicely on mobile view with no scrolling issues,Pass
+TC-042,Keyboard accessibility — drop zone focusable,Tab to drop zone; press Enter or Space,File picker dialog opens,Drop zone focused; Enter/Space opens file dialog.,Pass
+TC-043,Nav menu dropdowns render correctly,Hover over each top-nav item,Dropdown menus appear with correct links,All navigation dropdowns displayed correctly on hover,Pass
+TC-044,Footer links are functional,Scroll to footer; click each link,All linked pages load without 404,Footer links opened the intended pages without errors,Pass
+TC-045,Multiple rapid uploads don't break state,Upload image A; immediately upload image B before A finishes,Final state reflects image B only; no stale data from image A,The latest upload fully replaced the previous one with no remnants,Pass
+TC-046,Supported formats hint visible,Load page and inspect the drop zone,"Supported: PNG, JPG, WEBP • Max 20MB' hint text visible below Select button",The supported formats and max size hint text was clearly visible,Pass

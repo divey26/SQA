@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="PixelsSuite Image Converter Suite" verbose="1">
+    <test name="Image Converter Tests">
+        <classes>
+            <class name="com.pixelssuite.tests.overall.ImageConverterTests"/>
+            <class name="com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest"/>
+            <class name="com.pixelssuite.tests.topng.ToPngManualTestCasesTest"/>
+            <class name="com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest"/>
+            <class name="com.pixelssuite.tests.overall.OverallSystemTest"/>
+        </classes>
+    </test>
+</suite>
