@@ -1,0 +1,2291 @@
+<html>
+<head>
+<title>TestNG:  Image Converter Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Image Converter Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>108/36/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Apr 18 15:41:19 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>576 seconds (576735 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_037_downloadAfterChangingFormatMultipleTimes()'><b>TC_037_downloadAfterChangingFormatMultipleTimes</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-037: Download after changing format multiple times</td>
+<td><div><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_037_downloadAfterChangingFormatMultipleTimes(ToWebpManualTestCasesTest.java:322)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1043956282", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1043956282'><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_037_downloadAfterChangingFormatMultipleTimes(ToWebpManualTestCasesTest.java:322)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_029_changeTargetFormatViaDropdown()'><b>TC_029_changeTargetFormatViaDropdown</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td><div><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_029_changeTargetFormatViaDropdown(ToJpgManualTestCasesTest.java:217)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1342198213", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1342198213'><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_029_changeTargetFormatViaDropdown(ToJpgManualTestCasesTest.java:217)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-016, over20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads(ToJpgManualTestCasesTest.java:117)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1487465071", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1487465071'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads(ToJpgManualTestCasesTest.java:117)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-005, sample.gif</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:394)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads(ToJpgManualTestCasesTest.java:59)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace124154861", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace124154861'><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:394)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads(ToJpgManualTestCasesTest.java:59)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload invalid/unsupported file via drag & drop and verify rejection<br>Parameters: TC_018, zero.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads(ToPngManualTestCasesTest.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace438862179", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace438862179'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads(ToPngManualTestCasesTest.java:129)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload invalid/unsupported file via Select files and verify rejection<br>Parameters: TC_007, exact20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads(ToPngManualTestCasesTest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace966765267", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace966765267'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads(ToPngManualTestCasesTest.java:68)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload invalid/unsupported file via Select files and verify rejection<br>Parameters: TC-008, zero.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads(ToWebpManualTestCasesTest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1297767638", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1297767638'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads(ToWebpManualTestCasesTest.java:68)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload invalid/unsupported file via drag & drop and verify rejection<br>Parameters: TC-015, sample.gif</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:423)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads(ToWebpManualTestCasesTest.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1360999248", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1360999248'><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:423)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads(ToWebpManualTestCasesTest.java:129)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-017, exact20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads(ToJpgManualTestCasesTest.java:117)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace48339760", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace48339760'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads(ToJpgManualTestCasesTest.java:117)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload invalid/unsupported file via Select files and verify rejection<br>Parameters: TC-005, sample.gif</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:423)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads(ToWebpManualTestCasesTest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2039737344", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2039737344'><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:423)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads(ToWebpManualTestCasesTest.java:68)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload invalid/unsupported file via Select files and verify rejection<br>Parameters: TC-006, over20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads(ToWebpManualTestCasesTest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1032694234", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1032694234'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads(ToWebpManualTestCasesTest.java:68)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>5</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_029_changeTargetFormatViaDropdown()'><b>TC_029_changeTargetFormatViaDropdown</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_029: Change target format via dropdown</td>
+<td><div><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_029_changeTargetFormatViaDropdown(ToPngManualTestCasesTest.java:234)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace373085350", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace373085350'><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_029_changeTargetFormatViaDropdown(ToPngManualTestCasesTest.java:234)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload invalid/unsupported file via drag & drop and verify rejection<br>Parameters: TC_014, sample.pdf</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads(ToPngManualTestCasesTest.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1840164850", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1840164850'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads(ToPngManualTestCasesTest.java:129)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>5</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-015, sample.gif</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:394)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads(ToJpgManualTestCasesTest.java:117)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace414440302", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace414440302'><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:394)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads(ToJpgManualTestCasesTest.java:117)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload invalid/unsupported file via Select files and verify rejection<br>Parameters: TC_005, sample.gif</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:419)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads(ToPngManualTestCasesTest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace467131722", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace467131722'><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:419)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads(ToPngManualTestCasesTest.java:68)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload invalid/unsupported file via drag & drop and verify rejection<br>Parameters: TC-017, exact20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads(ToWebpManualTestCasesTest.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace349268879", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace349268879'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads(ToWebpManualTestCasesTest.java:129)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload invalid/unsupported file via drag & drop and verify rejection<br>Parameters: TC-016, over20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads(ToWebpManualTestCasesTest.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace656651580", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace656651580'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads(ToWebpManualTestCasesTest.java:129)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload invalid/unsupported file via drag & drop and verify rejection<br>Parameters: TC_017, exact20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads(ToPngManualTestCasesTest.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace442374654", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace442374654'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads(ToPngManualTestCasesTest.java:129)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload invalid/unsupported file via Select files and verify rejection<br>Parameters: TC_006, over20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads(ToPngManualTestCasesTest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2010671802", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2010671802'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads(ToPngManualTestCasesTest.java:68)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_029_changeTargetFormatViaDropdown()'><b>TC_029_changeTargetFormatViaDropdown</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-029: Change target format via dropdown</td>
+<td><div><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_029_changeTargetFormatViaDropdown(ToWebpManualTestCasesTest.java:234)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1407083386", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1407083386'><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_029_changeTargetFormatViaDropdown(ToWebpManualTestCasesTest.java:234)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-007, exact20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads(ToJpgManualTestCasesTest.java:59)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1961793483", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1961793483'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads(ToJpgManualTestCasesTest.java:59)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload invalid/unsupported file via Select files and verify rejection<br>Parameters: TC_004, sample.pdf</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads(ToPngManualTestCasesTest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1192239608", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1192239608'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads(ToPngManualTestCasesTest.java:68)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>5</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_037_downloadAfterChangingFormatMultipleTimes()'><b>TC_037_downloadAfterChangingFormatMultipleTimes</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td><div><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_037_downloadAfterChangingFormatMultipleTimes(ToJpgManualTestCasesTest.java:296)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace626211770", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace626211770'><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_037_downloadAfterChangingFormatMultipleTimes(ToJpgManualTestCasesTest.java:296)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload invalid/unsupported file via Select files and verify rejection<br>Parameters: TC-004, sample.pdf</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads(ToWebpManualTestCasesTest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace530410675", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace530410675'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads(ToWebpManualTestCasesTest.java:68)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>5</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-008, zero.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads(ToJpgManualTestCasesTest.java:59)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace199871622", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace199871622'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads(ToJpgManualTestCasesTest.java:59)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload invalid/unsupported file via drag & drop and verify rejection<br>Parameters: TC_015, sample.gif</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:419)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads(ToPngManualTestCasesTest.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1139693663", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1139693663'><pre>java.lang.AssertionError: Rejected file should not expose Download. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:419)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads(ToPngManualTestCasesTest.java:129)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload invalid/unsupported file via Select files and verify rejection<br>Parameters: TC_008, zero.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads(ToPngManualTestCasesTest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace970713705", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace970713705'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileInvalidUploads(ToPngManualTestCasesTest.java:68)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_037_downloadAfterChangingFormatMultipleTimes()'><b>TC_037_downloadAfterChangingFormatMultipleTimes</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_037: Download after changing format multiple times</td>
+<td><div><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_037_downloadAfterChangingFormatMultipleTimes(ToPngManualTestCasesTest.java:318)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace288197656", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace288197656'><pre>java.lang.UnsupportedOperationException: You may not select an option in disabled select
+	at org.openqa.selenium.support.ui.Select.assertSelectIsEnabled(Select.java:431)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.pixelssuite.pages.ImageConverterPage.selectFormatByVisibleText(ImageConverterPage.java:91)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_037_downloadAfterChangingFormatMultipleTimes(ToPngManualTestCasesTest.java:318)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload invalid/unsupported file via drag & drop and verify rejection<br>Parameters: TC_016, over20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads(ToPngManualTestCasesTest.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace231985318", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace231985318'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.assertRejectedState(ToPngManualTestCasesTest.java:422)
+	at com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropInvalidUploads(ToPngManualTestCasesTest.java:129)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-014, sample.pdf</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads(ToJpgManualTestCasesTest.java:117)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace992775130", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace992775130'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads(ToJpgManualTestCasesTest.java:117)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>5</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload invalid/unsupported file via Select files and verify rejection<br>Parameters: TC-007, exact20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads(ToWebpManualTestCasesTest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace759313844", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace759313844'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileInvalidUploads(ToWebpManualTestCasesTest.java:68)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>7</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-006, over20.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads(ToJpgManualTestCasesTest.java:59)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace543921564", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace543921564'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads(ToJpgManualTestCasesTest.java:59)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload invalid/unsupported file via drag & drop and verify rejection<br>Parameters: TC-014, sample.pdf</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads(ToWebpManualTestCasesTest.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace368335566", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace368335566'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads(ToWebpManualTestCasesTest.java:129)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>5</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload invalid/unsupported file via drag & drop and verify rejection<br>Parameters: TC-018, zero.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads(ToWebpManualTestCasesTest.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1270197769", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1270197769'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.assertRejectedState(ToWebpManualTestCasesTest.java:426)
+	at com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropInvalidUploads(ToWebpManualTestCasesTest.java:129)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads()'><b>validateSelectFileInvalidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-004, sample.pdf</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads(ToJpgManualTestCasesTest.java:59)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace257920482", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace257920482'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileInvalidUploads(ToJpgManualTestCasesTest.java:59)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads()'><b>validateDragDropInvalidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-018, zero.png</td>
+<td><div><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads(ToJpgManualTestCasesTest.java:117)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1376708275", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1376708275'><pre>java.lang.AssertionError: Rejected file should not move to a loaded state. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.assertRejectedState(ToJpgManualTestCasesTest.java:397)
+	at com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropInvalidUploads(ToJpgManualTestCasesTest.java:117)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_031_sameSourceAndTargetFormatHandledGracefully()'><b>TC_031_sameSourceAndTargetFormatHandledGracefully</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-031: Same source and target format handled gracefully</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_032_allSupportedTargetFormatsInDropdown()'><b>TC_032_allSupportedTargetFormatsInDropdown</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-032: All supported target formats in dropdown</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_031_sameSourceAndTargetFormatHandledGracefully()'><b>TC_031_sameSourceAndTargetFormatHandledGracefully</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_027_sizeMetadataDisplayedCorrectly()'><b>TC_027_sizeMetadataDisplayedCorrectly</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_020_dropFileOutsideTheDropZone()'><b>TC_020_dropFileOutsideTheDropZone</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropValidUploads()'><b>validateDragDropValidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload valid image via drag & drop and verify acceptance<br>Parameters: TC_013, WEBP.webp, WebP → PNG</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_045_multipleRapidUploadsDoNotBreakState()'><b>TC_045_multipleRapidUploadsDoNotBreakState</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_045: Multiple rapid uploads don't break state</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_042_keyboardAccessibilityDropZoneFocusable()'><b>TC_042_keyboardAccessibilityDropZoneFocusable</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_027_sizeMetadataDisplayedCorrectly()'><b>TC_027_sizeMetadataDisplayedCorrectly</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-027: Size metadata displayed correctly</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropValidUploads()'><b>validateDragDropValidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload valid image via drag & drop and verify acceptance<br>Parameters: TC-012, JPG.jpg, JPG → WebP</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_028_defaultFormatLabelIsJpgToPng()'><b>TC_028_defaultFormatLabelIsJpgToPng</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_028: Default format label is JPG → PNG</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_039_pageLoadsWithNoErrors()'><b>TC_039_pageLoadsWithNoErrors</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-039: Page loads with no errors</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_040_responsiveLayoutOnTabletViewport()'><b>TC_040_responsiveLayoutOnTabletViewport</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_019_dropZoneHighlightsOnDragOver()'><b>TC_019_dropZoneHighlightsOnDragOver</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_034_downloadedFileHasPngExtension()'><b>TC_034_downloadedFileHasPngExtension</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_034: Downloaded file has .png extension</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_030_convertPanelHiddenBeforeUpload()'><b>TC_030_convertPanelHiddenBeforeUpload</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_030: Convert panel hidden before upload</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validatePreviewAspectRatioCases()'><b>validatePreviewAspectRatioCases</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-026, portrait image.jpg</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_027_sizeMetadataDisplayedCorrectly()'><b>TC_027_sizeMetadataDisplayedCorrectly</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_027: Size metadata displayed correctly</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_022_previewShownAfterUpload()'><b>TC_022_previewShownAfterUpload</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-022: Preview shown after upload</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_024_previewClearedAfterClearAction()'><b>TC_024_previewClearedAfterClearAction</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_024: Preview cleared after Clear action</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropValidUploads()'><b>validateDragDropValidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload valid image via drag & drop and verify acceptance<br>Parameters: TC-013, WEBP.webp, WebP → PNG</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_022_previewShownAfterUpload()'><b>TC_022_previewShownAfterUpload</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_022: Preview shown after upload</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropValidUploads()'><b>validateDragDropValidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-012, JPG.jpg, JPG → PNG</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_045_multipleRapidUploadsDoNotBreakState()'><b>TC_045_multipleRapidUploadsDoNotBreakState</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-045: Multiple rapid uploads don't break state</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_039_pageLoadsWithNoErrors()'><b>TC_039_pageLoadsWithNoErrors</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_028_defaultFormatLabelIsPngToWebp()'><b>TC_028_defaultFormatLabelIsPngToWebp</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-028: Default format label is PNG → WEBP</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileValidUploads()'><b>validateSelectFileValidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload valid image via Select files and verify acceptance<br>Parameters: TC-002, JPG.jpg, JPG → WebP</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileValidUploads()'><b>validateSelectFileValidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-001, PNG.png, PNG → JPG</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_046_supportedFormatsHintVisible()'><b>TC_046_supportedFormatsHintVisible</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_046: Supported formats hint visible</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_044_footerLinksAreFunctional()'><b>TC_044_footerLinksAreFunctional</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_044: Footer links are functional</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_010_replaceExistingUploadViaSelectFile()'><b>TC_010_replaceExistingUploadViaSelectFile</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateDragDropValidUploads()'><b>validateDragDropValidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload valid image via drag & drop and verify acceptance<br>Parameters: TC-011, PNG.png, PNG → WebP</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_020_dropFileOutsideTheDropZone()'><b>TC_020_dropFileOutsideTheDropZone</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-020: Drop file outside the drop zone</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_041_responsiveLayoutOnMobileViewport()'><b>TC_041_responsiveLayoutOnMobileViewport</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_041: Responsive layout on mobile viewport</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_009_cancelFilePickerDialogKeepsPageUnchanged()'><b>TC_009_cancelFilePickerDialogKeepsPageUnchanged</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validatePreviewAspectRatioCases()'><b>validatePreviewAspectRatioCases</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-025, landscape image.jpg</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_040_responsiveLayoutOnTabletViewport()'><b>TC_040_responsiveLayoutOnTabletViewport</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_040: Responsive layout on tablet viewport</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_035_downloadButtonNotVisibleWithoutUpload()'><b>TC_035_downloadButtonNotVisibleWithoutUpload</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_035: Download button not visible without upload</td>
+<td></td>
+<td>5</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_038_clearButtonResetsEntireState()'><b>TC_038_clearButtonResetsEntireState</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_023_defaultStateNoFileSelected()'><b>TC_023_defaultStateNoFileSelected</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_023: Default state — no file selected</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_044_footerLinksAreFunctional()'><b>TC_044_footerLinksAreFunctional</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.ImageConverterTests.tcAuto005_uploadZeroByteImageShouldNotProducePreviewOrDownload()'><b>tcAuto005_uploadZeroByteImageShouldNotProducePreviewOrDownload</b><br>Test class: com.pixelssuite.tests.ImageConverterTests<br>Test method: Verify zero-byte image does not produce a downloadable conversion</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.ImageConverterTests@6e4784bc</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_034_downloadedFileHasJpgExtension()'><b>TC_034_downloadedFileHasJpgExtension</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validatePreviewAspectRatioCases()'><b>validatePreviewAspectRatioCases</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Preview aspect ratio preserved<br>Parameters: TC-025, landscape image.jpg</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_042_keyboardAccessibilityDropZoneFocusable()'><b>TC_042_keyboardAccessibilityDropZoneFocusable</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-042: Keyboard accessibility — drop zone focusable</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_034_downloadedFileHasWebpExtension()'><b>TC_034_downloadedFileHasWebpExtension</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-034: Downloaded file has .webp extension</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_035_downloadButtonNotVisibleWithoutUpload()'><b>TC_035_downloadButtonNotVisibleWithoutUpload</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileValidUploads()'><b>validateSelectFileValidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-003, WEBP.webp, WebP → JPG</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_032_allSupportedTargetFormatsInDropdown()'><b>TC_032_allSupportedTargetFormatsInDropdown</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_032: All supported target formats in dropdown</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_045_multipleRapidUploadsDoNotBreakState()'><b>TC_045_multipleRapidUploadsDoNotBreakState</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_039_pageLoadsWithNoErrors()'><b>TC_039_pageLoadsWithNoErrors</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_039: Page loads with no errors</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileValidUploads()'><b>validateSelectFileValidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload valid image via Select files and verify acceptance<br>Parameters: TC_001, JPG.jpg, JPG → PNG</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.ImageConverterTests.tcAuto003_uploadJpgAndDownloadWebp()'><b>tcAuto003_uploadJpgAndDownloadWebp</b><br>Test class: com.pixelssuite.tests.ImageConverterTests<br>Test method: Verify JPG upload on To WebP page and confirm WebP download</td>
+<td></td>
+<td>2</td>
+<td>com.pixelssuite.tests.ImageConverterTests@6e4784bc</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_032_allSupportedTargetFormatsInDropdown()'><b>TC_032_allSupportedTargetFormatsInDropdown</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validatePreviewAspectRatioCases()'><b>validatePreviewAspectRatioCases</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Preview aspect ratio preserved<br>Parameters: TC_026, portrait image.jpg</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileValidUploads()'><b>validateSelectFileValidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload valid image via Select files and verify acceptance<br>Parameters: TC-003, WEBP.webp, WebP → PNG</td>
+<td></td>
+<td>7</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_028_defaultFormatLabelIsPngToJpg()'><b>TC_028_defaultFormatLabelIsPngToJpg</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_022_previewShownAfterUpload()'><b>TC_022_previewShownAfterUpload</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>5</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_024_previewClearedAfterClearAction()'><b>TC_024_previewClearedAfterClearAction</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-024: Preview cleared after Clear action</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_033_downloadConvertedFileJpgToPng()'><b>TC_033_downloadConvertedFileJpgToPng</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_033: Download converted file (JPG → PNG)</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_036_downloadedImageIsNotCorrupted()'><b>TC_036_downloadedImageIsNotCorrupted</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_036: Downloaded image is not corrupted</td>
+<td></td>
+<td>2</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_010_replaceExistingUploadViaSelectFile()'><b>TC_010_replaceExistingUploadViaSelectFile</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-010: Replace existing PNG upload with new file</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileValidUploads()'><b>validateSelectFileValidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload valid image via Select files and verify acceptance<br>Parameters: TC_002, PNG.png, PNG → JPG</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.ImageConverterTests.tcAuto002_uploadPngAndDownloadJpg()'><b>tcAuto002_uploadPngAndDownloadJpg</b><br>Test class: com.pixelssuite.tests.ImageConverterTests<br>Test method: Verify PNG upload on To JPG page and confirm JPG download</td>
+<td></td>
+<td>2</td>
+<td>com.pixelssuite.tests.ImageConverterTests@6e4784bc</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.ImageConverterTests.tcAuto006_uploadGifShowsUnexpectedAcceptanceDefect()'><b>tcAuto006_uploadGifShowsUnexpectedAcceptanceDefect</b><br>Test class: com.pixelssuite.tests.ImageConverterTests<br>Test method: Document current defect: GIF is accepted although the page claims GIF is unsupported</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.ImageConverterTests@6e4784bc</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_042_keyboardAccessibilityDropZoneFocusable()'><b>TC_042_keyboardAccessibilityDropZoneFocusable</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_042: Keyboard accessibility — drop zone focusable</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validateSelectFileValidUploads()'><b>validateSelectFileValidUploads</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Upload valid image via Select files and verify acceptance<br>Parameters: TC-001, PNG.png, PNG → WebP</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_024_previewClearedAfterClearAction()'><b>TC_024_previewClearedAfterClearAction</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.ImageConverterTests.tcAuto001_uploadJpgAndDownloadPng()'><b>tcAuto001_uploadJpgAndDownloadPng</b><br>Test class: com.pixelssuite.tests.ImageConverterTests<br>Test method: Verify JPG upload on To PNG page and confirm PNG download</td>
+<td></td>
+<td>2</td>
+<td>com.pixelssuite.tests.ImageConverterTests@6e4784bc</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_023_defaultStateNoFileSelected()'><b>TC_023_defaultStateNoFileSelected</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_009_cancelFilePickerDialogKeepsPageUnchanged()'><b>TC_009_cancelFilePickerDialogKeepsPageUnchanged</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-009: Cancel file picker dialog keeps page unchanged</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validatePreviewAspectRatioCases()'><b>validatePreviewAspectRatioCases</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Preview aspect ratio preserved<br>Parameters: TC_025, landscape image.jpg</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_036_downloadedImageIsNotCorrupted()'><b>TC_036_downloadedImageIsNotCorrupted</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_036_downloadedImageIsNotCorrupted()'><b>TC_036_downloadedImageIsNotCorrupted</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-036: Downloaded image is not corrupted</td>
+<td></td>
+<td>2</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropValidUploads()'><b>validateDragDropValidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload valid image via drag & drop and verify acceptance<br>Parameters: TC_012, PNG.png, PNG → JPG</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_035_downloadButtonNotVisibleWithoutUpload()'><b>TC_035_downloadButtonNotVisibleWithoutUpload</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-035: Download button not visible without upload</td>
+<td></td>
+<td>5</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_041_responsiveLayoutOnMobileViewport()'><b>TC_041_responsiveLayoutOnMobileViewport</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-041: Responsive layout on mobile viewport</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_021_replaceExistingUploadViaDragAndDrop()'><b>TC_021_replaceExistingUploadViaDragAndDrop</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-021: Replace existing upload via drag & drop</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_031_sameSourceAndTargetFormatHandledGracefully()'><b>TC_031_sameSourceAndTargetFormatHandledGracefully</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_031: Same source and target format handled gracefully</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_041_responsiveLayoutOnMobileViewport()'><b>TC_041_responsiveLayoutOnMobileViewport</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_030_convertPanelHiddenBeforeUpload()'><b>TC_030_convertPanelHiddenBeforeUpload</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_019_dropZoneHighlightsOnDragOver()'><b>TC_019_dropZoneHighlightsOnDragOver</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-019: Drop zone highlights on drag-over</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_040_responsiveLayoutOnTabletViewport()'><b>TC_040_responsiveLayoutOnTabletViewport</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-040: Responsive layout on tablet viewport</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_009_cancelFilePickerDialogKeepsPageUnchanged()'><b>TC_009_cancelFilePickerDialogKeepsPageUnchanged</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_009: Cancel file picker dialog keeps page unchanged</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_038_clearButtonResetsEntireState()'><b>TC_038_clearButtonResetsEntireState</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_038: Clear button resets entire state</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_010_replaceExistingUploadViaSelectFile()'><b>TC_010_replaceExistingUploadViaSelectFile</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_010: Replace existing JPG upload with new file</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_043_navMenuDropdownsRenderCorrectly()'><b>TC_043_navMenuDropdownsRenderCorrectly</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-043: Nav menu dropdowns render correctly</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateSelectFileValidUploads()'><b>validateSelectFileValidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload valid image via Select files and verify acceptance<br>Parameters: TC_003, WEBP.webp, WebP → PNG</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.validatePreviewAspectRatioCases()'><b>validatePreviewAspectRatioCases</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: Preview aspect ratio preserved<br>Parameters: TC-026, portrait image.jpg</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_019_dropZoneHighlightsOnDragOver()'><b>TC_019_dropZoneHighlightsOnDragOver</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_019: Drop zone highlights on drag-over</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropValidUploads()'><b>validateDragDropValidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-013, WEBP.webp, WebP → JPG</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_038_clearButtonResetsEntireState()'><b>TC_038_clearButtonResetsEntireState</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-038: Clear button resets entire state</td>
+<td></td>
+<td>5</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_020_dropFileOutsideTheDropZone()'><b>TC_020_dropFileOutsideTheDropZone</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_020: Drop file outside the drop zone</td>
+<td></td>
+<td>6</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_033_downloadConvertedFilePngToJpg()'><b>TC_033_downloadConvertedFilePngToJpg</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_046_supportedFormatsHintVisible()'><b>TC_046_supportedFormatsHintVisible</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-046: Supported formats hint visible</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.validateDragDropValidUploads()'><b>validateDragDropValidUploads</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: Upload valid image via drag & drop and verify acceptance<br>Parameters: TC_011, JPG.jpg, JPG → PNG</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_021_replaceExistingUploadViaDragAndDrop()'><b>TC_021_replaceExistingUploadViaDragAndDrop</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.ImageConverterTests.tcAuto004_uploadPdfShouldNotProducePreviewOrDownload()'><b>tcAuto004_uploadPdfShouldNotProducePreviewOrDownload</b><br>Test class: com.pixelssuite.tests.ImageConverterTests<br>Test method: Verify unsupported PDF does not produce a downloadable conversion</td>
+<td></td>
+<td>5</td>
+<td>com.pixelssuite.tests.ImageConverterTests@6e4784bc</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_030_convertPanelHiddenBeforeUpload()'><b>TC_030_convertPanelHiddenBeforeUpload</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-030: Convert panel hidden before upload</td>
+<td></td>
+<td>5</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_044_footerLinksAreFunctional()'><b>TC_044_footerLinksAreFunctional</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-044: Footer links are functional</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateDragDropValidUploads()'><b>validateDragDropValidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-011, PNG.png, PNG → JPG</td>
+<td></td>
+<td>0</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_043_navMenuDropdownsRenderCorrectly()'><b>TC_043_navMenuDropdownsRenderCorrectly</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_023_defaultStateNoFileSelected()'><b>TC_023_defaultStateNoFileSelected</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-023: Default state — no file selected</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_021_replaceExistingUploadViaDragAndDrop()'><b>TC_021_replaceExistingUploadViaDragAndDrop</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_021: Replace existing upload via drag & drop</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.TC_046_supportedFormatsHintVisible()'><b>TC_046_supportedFormatsHintVisible</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest.validateSelectFileValidUploads()'><b>validateSelectFileValidUploads</b><br>Test class: com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest<br>Parameters: TC-002, JPG.jpg, JPG → PNG</td>
+<td></td>
+<td>7</td>
+<td>com.pixelssuite.tests.tojpg.ToJpgManualTestCasesTest@9225652</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest.TC_033_downloadConvertedFilePngToWebp()'><b>TC_033_downloadConvertedFilePngToWebp</b><br>Test class: com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest<br>Test method: TC-033: Download converted file (PNG → WEBP)</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.towebp.ToWebpManualTestCasesTest@6a400542</td></tr>
+<tr>
+<td title='com.pixelssuite.tests.topng.ToPngManualTestCasesTest.TC_043_navMenuDropdownsRenderCorrectly()'><b>TC_043_navMenuDropdownsRenderCorrectly</b><br>Test class: com.pixelssuite.tests.topng.ToPngManualTestCasesTest<br>Test method: TC_043: Nav menu dropdowns render correctly</td>
+<td></td>
+<td>1</td>
+<td>com.pixelssuite.tests.topng.ToPngManualTestCasesTest@654f0d9c</td></tr>
+</table><p>
+</body>
+</html>

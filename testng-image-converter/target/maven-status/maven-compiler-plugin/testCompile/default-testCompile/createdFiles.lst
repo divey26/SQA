@@ -1,0 +1,8 @@
+com\pixelssuite\tests\overall\OverallSystemTest.class
+com\pixelssuite\utils\TestFiles.class
+com\pixelssuite\tests\towebp\ToWebpManualTestCasesTest.class
+com\pixelssuite\tests\topng\ToPngManualTestCasesTest.class
+com\pixelssuite\tests\tojpg\ToJpgManualTestCasesTest.class
+com\pixelssuite\base\BaseTest.class
+com\pixelssuite\pages\ImageConverterPage.class
+com\pixelssuite\tests\overall\ImageConverterTests.class

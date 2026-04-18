@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-18T17:50:57 IST" name="Surefire suite" finished-at="2026-04-18T17:51:25 IST" duration-ms="27464">
+    <groups>
+    </groups>
+    <test started-at="2026-04-18T17:50:57 IST" name="Surefire test" finished-at="2026-04-18T17:51:25 IST" duration-ms="27464">
+      <class name="com.pixelssuite.tests.overall.OverallSystemTest">
+        <test-method is-config="true" signature="setUpSuiteDirectories()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:50:57 IST" name="setUpSuiteDirectories" finished-at="2026-04-18T17:50:57 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpSuiteDirectories -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:50:57 IST" name="setUp" finished-at="2026-04-18T17:50:59 IST" duration-ms="1617" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testColorPickerPage()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:50:59 IST" name="testColorPickerPage" description="Verify Color Picker tool loads" finished-at="2026-04-18T17:51:01 IST" duration-ms="2121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testColorPickerPage -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:01 IST" name="tearDown" finished-at="2026-04-18T17:51:02 IST" duration-ms="676" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testColorPickerPage status=SUCCESS method=OverallSystemTest.testColorPickerPage()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:02 IST" name="setUp" finished-at="2026-04-18T17:51:03 IST" duration-ms="992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCompressImageUpload()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:03 IST" name="testCompressImageUpload" description="Verify Image Compressor upload functionality" finished-at="2026-04-18T17:51:05 IST" duration-ms="2116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCompressImageUpload -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:05 IST" name="tearDown" finished-at="2026-04-18T17:51:06 IST" duration-ms="693" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCompressImageUpload status=SUCCESS method=OverallSystemTest.testCompressImageUpload()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:06 IST" name="setUp" finished-at="2026-04-18T17:51:07 IST" duration-ms="909" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCropImagePage()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:07 IST" name="testCropImagePage" description="Verify Image Cropper page loads" finished-at="2026-04-18T17:51:09 IST" duration-ms="2096" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCropImagePage -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:09 IST" name="tearDown" finished-at="2026-04-18T17:51:09 IST" duration-ms="690" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCropImagePage status=SUCCESS method=OverallSystemTest.testCropImagePage()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:09 IST" name="setUp" finished-at="2026-04-18T17:51:10 IST" duration-ms="897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testImageToPdfUpload()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:10 IST" name="testImageToPdfUpload" description="Verify Document Converter - Image to PDF upload functionality" finished-at="2026-04-18T17:51:12 IST" duration-ms="2100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testImageToPdfUpload -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:12 IST" name="tearDown" finished-at="2026-04-18T17:51:13 IST" duration-ms="440" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testImageToPdfUpload status=SUCCESS method=OverallSystemTest.testImageToPdfUpload()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:13 IST" name="setUp" finished-at="2026-04-18T17:51:14 IST" duration-ms="953" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMemeGeneratorPage()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:14 IST" name="testMemeGeneratorPage" description="Verify Meme Generator tool loads" finished-at="2026-04-18T17:51:16 IST" duration-ms="1940" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMemeGeneratorPage -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:16 IST" name="tearDown" finished-at="2026-04-18T17:51:16 IST" duration-ms="550" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMemeGeneratorPage status=SUCCESS method=OverallSystemTest.testMemeGeneratorPage()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:16 IST" name="setUp" finished-at="2026-04-18T17:51:17 IST" duration-ms="1018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testOcrUpload()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:17 IST" name="testOcrUpload" description="Verify Image to Text (OCR) upload functionality" finished-at="2026-04-18T17:51:19 IST" duration-ms="1598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOcrUpload -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:19 IST" name="tearDown" finished-at="2026-04-18T17:51:20 IST" duration-ms="753" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOcrUpload status=SUCCESS method=OverallSystemTest.testOcrUpload()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:20 IST" name="setUp" finished-at="2026-04-18T17:51:21 IST" duration-ms="930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPdfToWordPage()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:21 IST" name="testPdfToWordPage" description="Verify PDF to Word converter page loads" finished-at="2026-04-18T17:51:22 IST" duration-ms="1254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPdfToWordPage -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:22 IST" name="tearDown" finished-at="2026-04-18T17:51:22 IST" duration-ms="432" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testPdfToWordPage status=SUCCESS method=OverallSystemTest.testPdfToWordPage()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:22 IST" name="setUp" finished-at="2026-04-18T17:51:23 IST" duration-ms="992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testResizeImageUpload()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:23 IST" name="testResizeImageUpload" description="Verify Image Resizer upload functionality" finished-at="2026-04-18T17:51:24 IST" duration-ms="1217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResizeImageUpload -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:24 IST" name="tearDown" finished-at="2026-04-18T17:51:25 IST" duration-ms="419" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testResizeImageUpload status=SUCCESS method=OverallSystemTest.testResizeImageUpload()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="cleanUpSuite()[pri:0, instance:com.pixelssuite.tests.overall.OverallSystemTest@3d299e3]" started-at="2026-04-18T17:51:25 IST" name="cleanUpSuite" finished-at="2026-04-18T17:51:25 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUpSuite -->
+      </class> <!-- com.pixelssuite.tests.overall.OverallSystemTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
